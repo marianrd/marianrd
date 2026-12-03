@@ -86,7 +86,7 @@ What keeps me company while it compiles.
 | 🎮 **Gaming** | Counter-Strike 2 · Minecraft |
 | 📺 **Anime** | Monster · Suzumiya Haruhi no Yuuutsu · Ginga Eiyuu Densetsu |
 | 🎵 **Music** | Taylor Swift · Sabrina Carpenter · Chappell Roan · Olivia Rodrigo |
-| 🗣️ **Languages** | Spanish (native) · English (Cambridge C1 Advanced, scored at C2 level) |
+| 🗣️ **Languages** | Spanish (native) · English (Cambridge C1 Advanced, Grade A · C2 level) |
 
 ---
 

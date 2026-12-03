@@ -86,7 +86,7 @@ Lo que me acompaña mientras compila.
 | 🎮 **Gaming** | Counter-Strike 2 · Minecraft |
 | 📺 **Anime** | Monster · Suzumiya Haruhi no Yuuutsu · Ginga Eiyuu Densetsu |
 | 🎵 **Música** | Taylor Swift · Sabrina Carpenter · Chappell Roan · Olivia Rodrigo |
-| 🗣️ **Idiomas** | Español (nativo) · Inglés (Cambridge C1 Advanced, nivel C2) |
+| 🗣️ **Idiomas** | Español (nativo) · Inglés (Cambridge C1 Advanced, Grade A · nivel C2) |
 
 ---
 
