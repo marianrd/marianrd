@@ -6,7 +6,13 @@
 
 </div>
 
-Estudio Ingeniería Informática y, fuera de la cursada, construyo software que uso todos los días: un escritorio completo para Linux, herramientas de seguridad y monitoreo en Rust, firmware para ESP32 y la infraestructura self-hosted que lo sostiene. Me interesa lo que está cerca del sistema: cómo funcionan las cosas por dentro, y hacerlas andar de punta a punta. Hoy trabajo casi a tiempo completo en **StealWish**, un agregador de streaming self-hosted.
+Estudio Ingeniería Informática y, fuera de la cursada, construyo software que uso todos los días: un escritorio completo para Linux, herramientas de seguridad y monitoreo en Rust, firmware para ESP32 y la infraestructura self-hosted que lo sostiene.
+
+Me interesa lo que está cerca del sistema: cómo funcionan las cosas por dentro, y hacerlas andar de punta a punta.
+
+Trabajo con agentes de código (Claude Code y Codex): yo defino qué construir y cómo, y reviso y pruebo lo que sale.
+
+🔭 **Ahora:** casi a tiempo completo en **StealWish**, un agregador de streaming self-hosted.
 
 ---
 
@@ -19,6 +25,7 @@ Estudio Ingeniería Informática y, fuera de la cursada, construyo software que 
 | **Argus** *(privado)* | Auditor de seguridad para hosts Linux: daemon dirigido por eventos que registra logins SSH, `sudo`, cambios de paquetes y archivos críticos, los clasifica por severidad y alerta. | Rust · SQLite |
 | **Atalaya** *(privado)* | Monitoreo de una flota de VPS por Tailscale: agente en cada nodo, servidor central y panel web. | Rust · Tailscale |
 | **StealWish** *(privado)* | Agregador de streaming self-hosted con historial por cuenta, proxy propio y transcodificación HLS. | FastAPI · Go · HLS · PWA |
+| **Nido** *(privado)* | Instalador gráfico tipo DMG (arrastrar a Aplicaciones): convierte `.deb`, `.rpm` y tarballs en paquetes de pacman, y deja los AppImage en `~/Applications`. | Python · PySide6 · QML |
 | **Centinela** *(privado)* | Monitor de uptime al estilo Uptime Kuma, en Node puro y sin base de datos externa: ping, HTTP, Pi-hole y MQTT con push. | Node.js |
 | [**cppvector**](https://github.com/marianrd/cppvector) | Vector dinámico *header-only* en C++20 con soporte para algoritmos de la STL y nombres de métodos bilingües. | C++ |
 
@@ -56,6 +63,11 @@ Estudio Ingeniería Informática y, fuera de la cursada, construyo software que 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
+**Desarrollo con agentes**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://custom-icon-badges.demolab.com/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
+
 **Infraestructura**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -68,9 +80,9 @@ Estudio Ingeniería Informática y, fuera de la cursada, construyo software que 
 
 ## 🏠 Home Lab
 
-Una tailnet de Tailscale une una Raspberry Pi en casa con varios VPS ARM en Oracle Cloud. Todo se administra por SSH y se monitorea con herramientas propias (Atalaya, Centinela y Argus).
+Una tailnet de Tailscale une una Raspberry Pi en casa con varios VPS ARM en Oracle Cloud. Todo se administra por SSH y se monitorea con herramientas propias (Atalaya y Centinela).
 
-- **Red y DNS** — Pi-hole con Unbound para bloquear anuncios y rastreadores en toda la red.
+- **Red y DNS** — Pi-hole con Unbound para bloquear anuncios y rastreadores en toda la red, y CrowdSec protegiendo el VPS de Nextcloud.
 - **Servicios** — Nextcloud, servidores de Minecraft con Pterodactyl y Wings, y StealWish, todos en Docker detrás de Caddy.
 - **IA local** — Modelos llama.cpp repartidos entre los nodos, con un balanceador delante.
 - **Domótica** — El timbre de casa es un ESP8266 con firmware propio que publica por MQTT.

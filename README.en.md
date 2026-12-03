@@ -6,7 +6,13 @@
 
 </div>
 
-I'm an engineering student, and outside of class I build software I use every day: a full desktop environment for Linux, security and monitoring tools in Rust, ESP32 firmware, and the self-hosted infrastructure that keeps it all running. I'm drawn to whatever sits close to the system: how things work under the hood, and making them work end to end. These days I work almost full time on **StealWish**, a self-hosted streaming aggregator.
+I'm an engineering student, and outside of class I build software I use every day: a full desktop environment for Linux, security and monitoring tools in Rust, ESP32 firmware, and the self-hosted infrastructure that keeps it all running.
+
+I'm drawn to whatever sits close to the system: how things work under the hood, and making them work end to end.
+
+I work with coding agents (Claude Code and Codex): I decide what to build and how, and I review and test what comes out.
+
+🔭 **Now:** almost full time on **StealWish**, a self-hosted streaming aggregator.
 
 ---
 
@@ -19,6 +25,7 @@ I'm an engineering student, and outside of class I build software I use every da
 | **Argus** *(private)* | Security auditor for Linux hosts: an event-driven daemon that logs SSH logins, `sudo`, package changes and critical file edits, ranks them by severity and alerts. | Rust · SQLite |
 | **Atalaya** *(private)* | Monitoring for a fleet of VPSs over Tailscale: a node agent, a central server and a web dashboard. | Rust · Tailscale |
 | **StealWish** *(private)* | Self-hosted streaming aggregator with per-account history, a custom proxy and HLS transcoding. | FastAPI · Go · HLS · PWA |
+| **Nido** *(private)* | Graphical DMG-style installer (drag to Applications): turns `.deb`, `.rpm` and tarballs into pacman packages, and drops AppImages into `~/Applications`. | Python · PySide6 · QML |
 | **Centinela** *(private)* | Uptime monitor in the spirit of Uptime Kuma, in plain Node with no external database: ping, HTTP, Pi-hole and MQTT checks with push alerts. | Node.js |
 | [**cppvector**](https://github.com/marianrd/cppvector) | Header-only dynamic vector in C++20 with STL algorithm support and bilingual method names. | C++ |
 
@@ -56,6 +63,11 @@ I'm an engineering student, and outside of class I build software I use every da
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
+**Agentic development**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://custom-icon-badges.demolab.com/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
+
 **Infrastructure**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -68,9 +80,9 @@ I'm an engineering student, and outside of class I build software I use every da
 
 ## 🏠 Home Lab
 
-A Tailscale tailnet ties together a Raspberry Pi at home and several ARM VPSs on Oracle Cloud. Everything is managed over SSH and watched by my own tools (Atalaya, Centinela and Argus).
+A Tailscale tailnet ties together a Raspberry Pi at home and several ARM VPSs on Oracle Cloud. Everything is managed over SSH and watched by my own tools (Atalaya and Centinela).
 
-- **Network & DNS**: Pi-hole with Unbound, blocking ads and trackers across the whole network.
+- **Network & DNS**: Pi-hole with Unbound, blocking ads and trackers across the whole network, and CrowdSec protecting the Nextcloud VPS.
 - **Services**: Nextcloud, Minecraft servers on Pterodactyl and Wings, and StealWish, all in Docker behind Caddy.
 - **Local AI**: llama.cpp models spread across the nodes, with a load balancer in front.
 - **Home automation**: the doorbell is an ESP8266 with custom firmware that publishes over MQTT.
