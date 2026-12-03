@@ -80,7 +80,7 @@ Trabajo con agentes de código (Claude Code y Codex): yo defino qué construir y
 
 ## 🏠 Home Lab
 
-Una tailnet de Tailscale une una Raspberry Pi en casa con varios VPS ARM en Oracle Cloud. Todo se administra por SSH y se monitorea con herramientas propias (Atalaya y Centinela, con Argus en camino).
+Una tailnet de Tailscale une una Raspberry Pi en casa con varios VPS ARM en Oracle Cloud. Todo se administra por SSH y se monitorea con herramientas propias (Atalaya, Centinela y Argus).
 
 - **Red y DNS** — Pi-hole con Unbound para bloquear anuncios y rastreadores en toda la red, y CrowdSec protegiendo el VPS de Nextcloud.
 - **Servicios** — Nextcloud, servidores de Minecraft con Pterodactyl y Wings, y StealWish, todos en Docker detrás de Caddy.
